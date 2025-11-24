@@ -1,0 +1,5 @@
+{
+  "name": "Urban Life Simulator",
+  "description": "A turn-based life simulation board game engine where players navigate a town, manage time, and visit buildings to perform actions.",
+  "requestFramePermissions": []
+}
